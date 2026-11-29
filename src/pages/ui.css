@@ -1,0 +1,19 @@
+:root{--bg:#f4f6f3;--surface:#fff;--ink:#17262b;--dim:#5b6b70;--rule:#d5dcd9;--accent:#1f7a6d;--accent-ink:#fff;--loaded:#1f7a6d;--suspended:#c9791a;--unloaded:#4a6fa5;--discarded:#8a9aa0;--stopped:#b4412c;--hover:#eaefec;--focus:#0b57d0;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#121a1d;--surface:#1a2428;--ink:#e6edee;--dim:#9db0b5;--rule:#2d3b40;--accent:#43b5a3;--accent-ink:#0b1517;--loaded:#43b5a3;--suspended:#e0a04f;--unloaded:#86a8dc;--discarded:#78898f;--stopped:#e07a66;--hover:#22303a;--focus:#8ab4f8}}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:14px/1.45 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif}
+h1,h2,h3{font-weight:650;margin:0;letter-spacing:-.01em}h1{font-size:20px}h2{font-size:16px}h3{font-size:14px}
+a{color:var(--accent)}code{font:12px ui-monospace,Consolas,monospace;background:var(--hover);padding:1px 4px;border-radius:3px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:var(--surface);border:1px solid var(--rule);border-radius:5px;padding:4px 10px;cursor:pointer}
+button:hover{background:var(--hover)}button.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}button.danger{color:var(--stopped)}button:disabled{opacity:.45;cursor:default}
+button.ghost{border-color:transparent;background:transparent;padding:2px 6px}button.ghost:hover{background:var(--hover)}
+input[type=text],input[type=number],input[type=search],select,textarea{background:var(--surface);border:1px solid var(--rule);border-radius:5px;padding:4px 8px;min-width:0}
+:focus-visible{outline:2px solid var(--focus);outline-offset:1px}
+.dim{color:var(--dim)}.small{font-size:12px}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.grow{flex:1}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--discarded)}
+.s-active .dot,.s-loaded .dot,.s-loading .dot{background:var(--loaded)}.s-active .dot{box-shadow:0 0 0 3px color-mix(in srgb,var(--loaded) 25%,transparent)}.s-suspended .dot{background:var(--suspended)}.s-unloaded .dot{background:var(--unloaded)}.s-stopped .dot{background:var(--stopped)}
+.s-loading .dot{animation:pulse 1s infinite}@keyframes pulse{50%{opacity:.3}}@media (prefers-reduced-motion:reduce){.s-loading .dot{animation:none}}
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:6px;z-index:9}
+.banner{background:color-mix(in srgb,var(--suspended) 18%,var(--surface));border:1px solid var(--suspended);border-radius:6px;padding:8px 12px;margin:0 0 12px}
+img.fav{width:16px;height:16px;border-radius:3px;vertical-align:-3px;flex:none}

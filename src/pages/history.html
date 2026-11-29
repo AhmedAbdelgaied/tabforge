@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>TabForge history</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="dashboard.css"></head>
+<body><header><h1>History</h1><span class="grow"></span><a href="dashboard.html">Dashboard</a><a href="catalogues.html">PDF catalogues</a><a href="options.html#history">Settings</a></header>
+<main><div class="row bar"><input type="search" id="q" class="grow" placeholder="Search title or URL"><input type="date" id="from" aria-label="From"><input type="date" id="to" aria-label="To"><select id="cat" aria-label="Category"><option value="">All categories</option></select><input type="text" id="host" placeholder="Domain" size="16"><label class="small">min active <input type="number" id="min" value="0" min="0" style="width:60px"> s</label><button id="go" class="primary">Search</button></div>
+<div class="row bar"><span id="count" class="small dim"></span><span class="grow"></span><button id="selall">Select shown</button><button id="del" class="danger">Delete selected</button><button id="delall" class="danger">Delete all shown</button><button id="csv">Export CSV</button><button id="json">Export JSON</button><button id="pdf">Save as PDF record</button></div>
+<div class="tw"><table><thead><tr><th></th><th>Time</th><th>Title</th><th>Category</th><th class="num">Active</th><th class="num">Open</th><th class="num">Activations</th><th>Tab activity</th></tr></thead><tbody id="body"></tbody></table></div>
+<p><button id="more" hidden>Load more</button></p>
+<h2 style="margin-top:24px">Top sites by active time (shown results)</h2><div id="top"></div></main>
+<script type="module" src="history.js"></script></body></html>

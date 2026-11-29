@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>TabForge downloads</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="dashboard.css"><link rel="stylesheet" href="downloads.css"></head>
+<body><header><h1>Downloads</h1><span id="hoststat" class="small dim"></span><span class="grow"></span><button id="setbtn">Settings</button><a href="dashboard.html">Dashboard</a></header>
+<main><div id="banner"></div>
+<section class="panel"><h2>1 &middot; Source</h2>
+<div class="row"><input type="text" id="url" class="grow" placeholder="Video / page / playlist URL, or .m3u8 link" aria-label="URL"><select id="tabsel" aria-label="Open tab"><option value="">or pick an open tab...</option></select>
+<select id="engine" aria-label="Engine"><option value="auto">Engine: auto</option><option value="native">yt-dlp (helper)</option><option value="browser">Built-in (HLS)</option></select><button class="primary" id="fetch">Fetch info</button></div>
+<p id="srcmsg" class="small dim"></p><div id="info"></div></section>
+<section class="panel" id="secpanel" hidden><h2>2 &middot; Sections</h2><p class="small dim">Only the selected ranges are downloaded (not the whole video). Each section can have its own resolution.</p>
+<div id="timeline" class="timeline" aria-label="Section timeline"></div><div class="row bar" id="sectools"></div><div id="seclist"></div></section>
+<section class="panel" id="optpanel" hidden><h2>3 &middot; Output</h2><div id="opts" class="optgrid"></div><div class="row bar"><button class="primary" id="addq">Add to queue</button><button id="addnow">Add &amp; start now</button><span class="grow"></span><select id="presetsel" aria-label="Preset"><option value="">Presets...</option></select><button id="presetsave">Save preset</button><button id="presetdel" class="danger">Delete</button></div></section>
+<section class="panel"><div class="row"><h2 class="grow">Queue</h2><button id="startall">Start all</button><button id="pauseall">Pause all</button><button id="cleardone">Clear completed</button></div><div id="queue"></div></section>
+<dialog id="settings"><form method="dialog"><h2>Downloader settings</h2><div id="setgrid" class="optgrid"></div><div class="row bar"><button type="button" id="chk">Check helper</button><button type="button" id="upd">Update yt-dlp</button><span class="grow"></span><button class="primary" value="close">Done</button></div><pre id="chkout" class="small"></pre></form></dialog></main>
+<script type="module" src="downloads.js"></script></body></html>

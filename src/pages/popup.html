@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="ui.css">
+<style>body{width:340px;padding:12px}.sec{border-top:1px solid var(--rule);padding-top:10px;margin-top:10px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.grid button{text-align:left}
+#cur{display:flex;gap:8px;align-items:center}#cur .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#res{max-height:150px;overflow:auto;margin-top:6px}#res button{display:flex;gap:6px;width:100%;text-align:left;border:0;background:none;padding:3px 4px}
+.mods label{display:inline-flex;gap:4px;margin:2px 8px 2px 0;font-size:12px}</style></head>
+<body><div id="banner"></div><div id="cur"></div>
+<div class="row" style="margin:8px 0"><input type="search" id="q" class="grow" placeholder="Search open tabs"></div><div id="res"></div>
+<div id="gate" class="small dim"></div>
+<div class="sec"><h3>This tab</h3><div class="grid" id="tab"></div><div class="row small" style="margin-top:8px"><label for="res-q">Default resolution here</label><select id="res-q"><option value="">inherit</option><option value="auto">auto</option><option>2160</option><option>1440</option><option>1080</option><option>720</option><option>480</option><option>360</option></select><button id="rem" class="ghost small" title="YouTube: read current quality">use current</button></div></div>
+<div class="sec"><h3>This window</h3><div class="grid" id="win"></div></div>
+<div class="sec"><h3>All tabs</h3><div class="grid" id="all"></div></div>
+<div class="sec mods"><h3>Modules</h3><div id="mods"></div></div>
+<div class="sec row"><button id="dash" class="primary">Dashboard</button><button id="opt">Settings</button><button id="hist">History</button><button id="pdf">PDF</button><button id="dl">Downloads</button></div>
+<script type="module" src="popup.js"></script></body></html>

@@ -1,0 +1,12 @@
+header{display:flex;align-items:center;gap:16px;padding:10px 20px;border-bottom:1px solid var(--rule);background:var(--surface);position:sticky;top:0;z-index:3}
+nav{display:flex;gap:2px}nav button{border:0;background:none;border-bottom:2px solid transparent;border-radius:0;padding:6px 10px}nav button[aria-selected=true]{border-color:var(--accent);font-weight:650}
+main{padding:16px 20px;max-width:1500px;margin:auto}.stats{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--rule);border-radius:6px;background:var(--surface);margin-bottom:10px}
+.stat{padding:8px 16px;border-right:1px solid var(--rule);min-width:92px}.stat:last-child{border:0}.stat b{display:block;font-size:22px;font-weight:650;line-height:1.1}.stat span{font-size:12px;color:var(--dim)}
+.mem{margin-bottom:12px}.meter{height:8px;background:var(--hover);border-radius:4px;overflow:hidden;margin:4px 0}.meter i{display:block;height:100%;background:var(--accent)}
+.bar{margin-bottom:8px}.chip{border-radius:12px;padding:2px 10px;font-size:12px}.chip[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.tw{overflow:auto;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}table{border-collapse:collapse;width:100%;font-size:13px}
+th{position:sticky;top:0;background:var(--surface);text-align:left;font-weight:600;padding:6px 8px;border-bottom:1px solid var(--rule);white-space:nowrap;cursor:pointer}th.nosort{cursor:default}
+td{padding:5px 8px;border-bottom:1px solid var(--rule);vertical-align:middle}tr:hover td{background:var(--hover)}tr.sel td{background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.ttl{display:flex;gap:8px;align-items:center;max-width:460px}.ttl div{min-width:0}.ttl b,.ttl span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500}.ttl span{font-size:11px;color:var(--dim)}
+.acts{white-space:nowrap}.acts button{padding:1px 6px;font-size:12px}.num{text-align:right;font-variant-numeric:tabular-nums}
+.card{border:1px solid var(--rule);border-radius:6px;background:var(--surface);padding:10px 14px;margin-bottom:8px}

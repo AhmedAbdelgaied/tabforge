@@ -1,0 +1,9 @@
+{
+  "name": "com.tabforge.host",
+  "description": "TabForge helper for yt-dlp and ffmpeg",
+  "path": "F:\\test\\New folder (10)\\idm\\tabforge (2)\\tabforge\\native\\tabforge_host.bat",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://oghbdmiacphjknmcbdjhmjioadlcdlfb/"
+  ]
+}

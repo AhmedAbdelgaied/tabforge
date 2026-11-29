@@ -1,0 +1,69 @@
+{
+  "manifest_version": 3,
+  "name": "TabForge",
+  "version": "1.0.0",
+  "description": "Local-only tab, memory, network and media manager: lazy tabs, suspend/discard, per-site rules, history, PDF tab catalogues.",
+  "minimum_chrome_version": "121",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "TabForge",
+    "default_popup": "src/pages/popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png"
+    }
+  },
+  "background": {
+    "service_worker": "src/background/index.js",
+    "type": "module"
+  },
+  "options_ui": {
+    "page": "src/pages/options.html",
+    "open_in_tab": true
+  },
+  "omnibox": {
+    "keyword": "tf"
+  },
+  "commands": {
+    "suspend-tab": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "Suspend the current tab"
+    },
+    "open-dashboard": {
+      "suggested_key": {
+        "default": "Alt+Shift+D"
+      },
+      "description": "Open the TabForge dashboard"
+    }
+  },
+  "permissions": [
+    "tabs",
+    "tabGroups",
+    "storage",
+    "unlimitedStorage",
+    "alarms",
+    "scripting",
+    "declarativeNetRequest",
+    "webNavigation",
+    "contextMenus",
+    "idle",
+    "system.memory",
+    "favicon"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArDXq+Mh3dK5r0RZYF2q0uI7AoPuUis+5kt/wA0Fp0SsQtMutduRe85iJhQZT2GZ81vzUo4BYPNUfJqzspa0PHVZ6M/2s/CLQzj+MvuOrr7eNttyLp8gdOxJm5oj8yHK0qcgxPJqvrFOnV9D4ryXg+GriYU/xl/VGHx5WSZTY3wdjL3JDiMUJmJFN/rGg8vEYh6s5BuT3zOKbrSyA1uaNZWwoLj8HWQAR1GKVrt48AteV3pt+aDV8PTFQEqgN67ZJbihklgrDrE6uH3XOkfm6VnCPElSjS1AEjYfEn+JYvFhrDxYgCmulrZyYwh1LrrY0KX0q6KXuOx5CUoIy3iFI7wIDAQAB",
+  "optional_permissions": [
+    "nativeMessaging",
+    "downloads",
+    "offscreen"
+  ]
+}

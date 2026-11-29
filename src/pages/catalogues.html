@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>TabForge PDF library</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="dashboard.css">
+<style>.split{display:grid;grid-template-columns:340px 1fr;gap:14px;height:calc(100vh - 130px)}#list{overflow:auto}#view{border:1px solid var(--rule);border-radius:6px;width:100%;height:100%;background:var(--surface)}.item{width:100%;text-align:left;display:block;margin-bottom:6px;padding:8px 10px}.item[aria-current=true]{border-color:var(--accent);box-shadow:inset 3px 0 var(--accent)}details.new{margin-bottom:10px}
+@media(max-width:800px){.split{grid-template-columns:1fr;height:auto}#view{height:70vh}}</style></head>
+<body><header><h1>PDF library</h1><span class="grow"></span><a href="dashboard.html">Dashboard</a><a href="history.html">History</a><a href="options.html#catalogue">Settings</a></header>
+<main><div class="row bar"><input type="search" id="q" class="grow" placeholder="Search names, titles and URLs inside PDFs"><select id="kind"><option value="">All</option><option value="catalogue">Tab catalogues</option><option value="history">History records</option></select><button id="prev">Generate missing previews</button><button class="primary" id="new">Create catalogue now</button></div>
+<details class="new" id="newbox"><summary>Catalogue options for this run (defaults come from Settings)</summary><div class="row" id="opts" style="margin-top:8px"></div></details>
+<div id="prog" class="small dim" role="status"></div>
+<div class="split"><div id="list"></div><div><div class="row bar" id="tools"></div><iframe id="view" title="PDF preview"></iframe></div></div></main>
+<script type="module" src="catalogues.js"></script></body></html>

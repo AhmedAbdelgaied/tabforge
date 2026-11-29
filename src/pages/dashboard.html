@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>TabForge dashboard</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="dashboard.css"></head>
+<body><header><h1>TabForge</h1><nav role="tablist"><button role="tab" data-v="tabs" aria-selected="true">Tabs</button><button role="tab" data-v="sessions">Sessions</button><button role="tab" data-v="groups">Saved groups</button></nav>
+<span class="grow"></span><a href="history.html">History</a><a href="catalogues.html">PDF catalogues</a><a href="options.html">Settings</a></header>
+<main><div id="banner"></div>
+<section id="v-tabs"><div id="stats" class="stats"></div><div id="mem" class="mem"></div>
+<div class="row bar"><input type="search" id="q" class="grow" placeholder="Search title, URL, host   (state:suspended  win:2  audible)" aria-label="Search tabs"><div id="chips" class="row"></div><button id="refresh">Refresh memory</button><label class="small"><input type="checkbox" id="auto"> auto</label></div>
+<div class="row bar" id="bulk"></div><div class="row bar" id="grp"></div>
+<div class="tw"><table><thead><tr id="head"></tr></thead><tbody id="body"></tbody></table></div><p id="empty" class="dim" hidden>No tabs match.</p></section>
+<section id="v-sessions" hidden><div class="row bar"><input type="text" id="sname" placeholder="Snapshot name (optional)"><button class="primary" id="snap">Save snapshot now</button></div><div id="snaps"></div></section>
+<section id="v-groups" hidden><p class="dim small">Save a tab group from the Tabs view (group menu), then reopen it later as lazy tabs.</p><div id="sgroups"></div></section></main>
+<script type="module" src="dashboard.js"></script></body></html>
